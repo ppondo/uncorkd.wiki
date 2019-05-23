@@ -34,7 +34,7 @@
         id: 2,
         name: "Landshark Lager",
         style: "Lager",
-        ABV: "4.6"
+        ABV: "4.6",
         averageRating: 3.50,
         breweryId: 1,
       },
@@ -42,7 +42,7 @@
         id: 15,
         name: "Haze",
         style: "IPA",
-        ABV: "8.2"
+        ABV: "8.2",
         averageRating: 4.25,
         breweryId: 7,
       },
@@ -50,7 +50,7 @@
         id: 10,
         name: "Guinness Draught",
         style: "Stout",
-        ABV: "4.2"
+        ABV: "4.2",
         averageRating: 5.00,
         breweryId: 12,
       }
@@ -60,19 +60,19 @@
         id: 7,
         username: "i_love_beer",
         checkins: [],       
-        profile_photo: "https://realnicepic.com/selfie"  
+        profile_photo: "https://realnicepic.com/selfie",  
       },
       17: {
         id: 17,
         username: "ppondo",
-        checkins: [2, 4, 10]
-        profile_photo: "https://photo.com/default_silhouette" // default photo
+        checkins: [2, 4, 10],
+        profile_photo: "https://photo.com/default_silhouette", // default photo
       },
       5: {
         id: 5,
         username: "suzyG",
-        checkins: [6, 9, 17, 34]
-        profile_photo: "https://realnicepic.com/another_selfie"
+        checkins: [6, 9, 17, 34],
+        profile_photo: "https://realnicepic.com/another_selfie",
       }
     },
 
