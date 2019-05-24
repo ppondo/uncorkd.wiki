@@ -31,7 +31,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `BeverageShow`
   + `CheckinsIndex`
 
-+ `/beverage/:beverageId/edit`
++ `/beverage/edit/:beverageId`
   + `BeverageForm`
 
 + `/beverage/new`
@@ -40,7 +40,7 @@ The following routes, defined in `App`, will render components between `NavBar` 
 + `/brewery/new`
   + `BreweryForm`
 
-+ `/brewery/:breweryId/edit`
++ `/brewery/edit/:breweryId`
   + `BreweryForm`
 
 + `/brewery/:breweryId`
