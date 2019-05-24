@@ -56,20 +56,20 @@
       }
     },
     users: {
-      7: {
-        id: 7,
+      5: {
+        id: 5,
         username: "i_love_beer",
         checkins: [],       
         profile_photo: "https://realnicepic.com/selfie",  
       },
-      17: {
-        id: 17,
+      6: {
+        id: 6,
         username: "ppondo",
         checkins: [2, 4, 10],
         profile_photo: "https://photo.com/default_silhouette", // default photo
       },
-      5: {
-        id: 5,
+      17: {
+        id: 17,
         username: "suzyG",
         checkins: [6, 9, 17, 34],
         profile_photo: "https://realnicepic.com/another_selfie",
@@ -110,6 +110,6 @@
     beverageForm: ["beverage ABV cannot be blank"],
   },
 
-  session: { currentUserId: 45 }
+  session: { currentUserId: 6 }
 }
 ```
