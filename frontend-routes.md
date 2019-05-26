@@ -23,13 +23,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `CheckinsIndex`
     + `CheckinsIndexItem`
 
-+ `/beverage/checkin`
-  + `BeverageShow`
-  + `CheckinsForm`
++ `/user/:user_id/checkin/:checkin_id`
+  + `CheckinsShow`
 
 + `/beverage/:beverageId`
   + `BeverageShow`
   + `CheckinsIndex`
+  + `CheckinsForm`
 
 + `/beverage/edit/:beverageId`
   + `BeverageForm`
