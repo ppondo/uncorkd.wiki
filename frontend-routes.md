@@ -30,20 +30,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `BeverageShow`
   + `CheckinsIndex`
   + `CheckinsForm`
-
-+ `/beverage/edit/:beverageId`
   + `BeverageForm`
 
-+ `/beverage/new`
-  + `BeverageForm`
-
-+ `/brewery/new`
-  + `BreweryForm`
-
-+ `/brewery/edit/:breweryId`
-  + `BreweryForm`
 
 + `/brewery/:breweryId`
   + `BreweryShow`
+  + `BreweryForm`
   + `CheckinsIndex`
     + `CheckinsIndexItem`
