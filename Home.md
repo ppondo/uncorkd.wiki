@@ -2,7 +2,7 @@ Welcome to the Uncorkd wiki!
 
 # Uncorkd Design Documents
 
-[Uncorkd Live]()
+[Uncorkd Live](https://uncork-d.herokuapp.com/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
